@@ -22,5 +22,5 @@ test("GET /api/message should return message", async () => {
   const response = await request(app).get("/api/message");
 
   assert.strictEqual(response.status, 200);
-  assert.strictEqual(response.body.version, "1.0.0");
+  assert.strictEqual(response.body.version, "1.0.1");
 });
