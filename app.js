@@ -24,7 +24,7 @@ app.get("/health", (req, res) => {
 app.get("/api/message", (req, res) => {
   res.json({
     message: "Hello from Express CI/CD Pipeline!",
-    version: "1.0.0",
+    version: "1.0.1",
   });
 });
 
